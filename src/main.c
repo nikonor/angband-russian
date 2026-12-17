@@ -373,7 +373,7 @@ int main(int argc, char *argv[])
 	bool args = TRUE;
 
 	/* XXX */
-	setlocale(LC_ALL, "ru_RU.koi8r");
+	setlocale(LC_ALL, "");
 
 	/* Save the "program name" XXX XXX XXX */
 	argv0 = argv[0];

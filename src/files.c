@@ -5012,7 +5012,7 @@ void html_screenshot(cptr name)
 	             VERSION_NAME, VERSION_MAJOR, VERSION_MINOR, VERSION_PATCH);
 	/* Mega-Hack */
 #ifndef WINDOWS
-	fprintf(htm, "<META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=koi8-r\">");
+	fprintf(htm, "<META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=utf-8\">");
 #else /* WINDOWS */
 	fprintf(htm, "<META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=windows-1251\">");
 #endif /* WINDOWS */

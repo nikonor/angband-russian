@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# OBSOLETE: the source tree is UTF-8 now (see plan.md); KOI8-R->CP1251 recode
+# no longer applies. Kept for history.
+
 # Converts the whole source tree to CP-1251 line endings
 # Note! This will mess file permissions
 
